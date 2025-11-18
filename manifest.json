@@ -1,0 +1,24 @@
+
+{
+  "name": "Laser Mirror Puzzle",
+  "short_name": "LaserPuzzle",
+  "description": "Een puzzelgame waar je spiegels plaatst om de laser naar het doel te leiden",
+  "start_url": "/",
+  "display": "standalone",
+  "prefer_related_applications": false,
+  "background_color": "#1a1a2e",
+  "theme_color": "#1a1a2e",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
